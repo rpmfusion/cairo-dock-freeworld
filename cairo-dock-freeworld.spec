@@ -1,11 +1,11 @@
 %global	urlver	3.6
-%global	mainver	3.6.103
+%global	mainver	3.6.104
 
 %global	plugin_least_ver	3.6.0
 
 %global	use_git	1
-%global	gitdate	20261028
-%global	githash	614417bd800e7e61a36ea05db7b86c8d72481bd3
+%global	gitdate	20261101
+%global	githash	7bb8ef7c3b2f827458f9e6f978784a1e78c0a391
 %global	shorthash	%(c=%{githash} ; echo ${c:0:7})
 
 %global	tarballver	%{mainver}%{?use_git:-%{gitdate}git%{shorthash}}
