@@ -1,11 +1,11 @@
 %global	urlver	3.6
-%global	mainver	3.6.104
+%global	mainver	3.6.105
 
 %global	plugin_least_ver	3.6.103
 
 %global	use_git	1
-%global	gitdate	20261102
-%global	githash	1454fd323bf2f9411958a1ecabe4edd76b286a61
+%global	gitdate	20261203
+%global	githash	68263939640c61747be6594b80ee693c03979643
 %global	shorthash	%(c=%{githash} ; echo ${c:0:7})
 
 %global	tarballver	%{mainver}%{?use_git:-%{gitdate}git%{shorthash}}
@@ -75,6 +75,7 @@ BuildRequires:	pkgconfig(json-c)
 BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	pkgconfig(libevdev)
 BuildRequires:	pkgconfig(librsvg-2.0)
+BuildRequires:	pkgconfig(libsecret-1)
 BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	pkgconfig(systemd)
 BuildRequires:	pkgconfig(wayland-egl)
