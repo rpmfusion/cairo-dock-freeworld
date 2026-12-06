@@ -1,7 +1,7 @@
 %global	urlver	3.7
 %global	mainver	3.7.0
 
-%global	plugin_least_ver	3.6.103
+%global	plugin_least_ver	3.7.0
 
 %dnl	%global	use_git	1
 %global	gitdate	20261203
