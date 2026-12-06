@@ -1,9 +1,9 @@
-%global	urlver	3.6
-%global	mainver	3.6.105
+%global	urlver	3.7
+%global	mainver	3.7.0
 
 %global	plugin_least_ver	3.6.103
 
-%global	use_git	1
+%dnl	%global	use_git	1
 %global	gitdate	20261203
 %global	githash	68263939640c61747be6594b80ee693c03979643
 %global	shorthash	%(c=%{githash} ; echo ${c:0:7})
@@ -25,7 +25,7 @@
 
 ##########################################
 %global		flagrel	%{nil}
-%global		use_gcc_strict_sanitize	1
+%global		use_gcc_strict_sanitize	0
 
 %if	0%{?use_gcc_strict_sanitize} >= 1
 %global		flagrel	%{flagrel}.san
@@ -218,6 +218,9 @@ install -cpm 644 \
 %{_libdir}/%{name}/libgldi.so.3*
 
 %changelog
+* Sun Dec 06 2026 Mamoru TASAKA <mtasaka@fedoraproject.org> - 3.7.0-1
+- 3.7.0
+
 * Tue Aug 04 2026 Mamoru TASAKA <mtasaka@fedoraproject.org> - 3.6.2-4
 - Fix build with ninja based cmake 4
 
